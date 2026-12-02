@@ -23,7 +23,9 @@ In 2026, Ashley became Assistant Professor of Computational Neuroscience at Aarh
 Ashley is passionate about science communication and open science, and holds the position of Chair-Elect of the OHBM Communications Committee. She has also interviewed a number of eminent researchers for the OHBM Blog, including Profs Rogier Mars, Mac Shine, and Joana Cabral. Watch her conversation with Joana Cabral [here](https://www.youtube.com/watch?v=pcKD4KbDzBo).
 
 <i class="fab fa-youtube"></i> Watch Ashley <a href="https://www.youtube.com/watch?v=wQUWL0gtCCg">discuss</a> interoception as a transdiagnostic biomarker at OHBM 2024 in Seoul, Korea.
+
 <i class="fab fa-youtube"></i> Listen to Ashley <a href="https://youtu.be/Vb07mpQ32qg">discuss</a> making research relatable and accessible on The SciComm Spectrum Podcast.
+
 <i class="fab fa-youtube"></i> Watch Ashley's <a href="https://www.youtube.com/watch?v=s6q0qYuLKj4">hands-on tutorial</a> on DCM for Evoked Responses using SPM12.
 
 ####Representative publications:
