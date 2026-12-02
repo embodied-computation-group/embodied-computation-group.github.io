@@ -20,7 +20,7 @@ Ashley is an international expert in Dynamic Causal Modelling (DCM), and teaches
 
 In 2026, Ashley became Assistant Professor of Computational Neuroscience at Aarhus University. Her extensive mentorship experience includes the co-supervision of a Neuroscience Academy Denmark (NAD) PhD student with Prof. Micah Allen, mentorship of a PhD student as part of the Society of Philosophy and Neuroscience mentorship program, and early career researcher mentorship through the OHBM Mentorship Program. She was also recently appointed as NAD Column Speaker for *Brain States and Brain-Body Interactions*, which involves the organisation of column symposia at the NAD Annual Meetings. 
 
-Ashley is passionate about science communication and open science, and holds the position of Chair-Elect of the OHBM Communications Committee. She has also interviewed a number of eminent researchers for the OHBM Blog, including Profs Rogier Mars, Mac Shine, and Joana Cabral. Watch her conversation with Joana Cabral [here](https://www.youtube.com/watch?v=pcKD4KbDzBo).
+Ashley is passionate about science communication and open science, and holds the position of Chair-Elect of the [OHBM Communications Committee](https://www.ohbm-com.com/). She has also interviewed a number of eminent researchers for the OHBM Blog, including Profs Rogier Mars, Mac Shine, and Joana Cabral. Watch her conversation with Joana Cabral [here](https://www.youtube.com/watch?v=pcKD4KbDzBo).
 
 <i class="fab fa-youtube"></i> Watch Ashley <a href="https://www.youtube.com/watch?v=wQUWL0gtCCg">discuss</a> interoception as a transdiagnostic biomarker at OHBM 2024 in Seoul, Korea.
 
@@ -28,7 +28,7 @@ Ashley is passionate about science communication and open science, and holds the
 
 <i class="fab fa-youtube"></i> Watch Ashley's <a href="https://www.youtube.com/watch?v=s6q0qYuLKj4">hands-on tutorial</a> on DCM for Evoked Responses using SPM12.
 
-####Representative publications:
+#### Representative publications:
 
 - **Tyrer A**, Fischer Ehmsen J, Hoogervorst K, et al. (2026). [Peripheral Beta-Blockade Differentially Enhances Cardiac and Respiratory Interoception](https://doi.org/10.1101/2025.02.28.640776) *Nature Communications* (*in press*).
 - **Tyrer A**, Nikolova N, Dubois M, et al. (2026). [Cortical Microstructural Variations Correlate with Individual Differences in Gamified Exploration–Exploitation Behaviours](https://doi.org/10.5334/cpsy.164) *Computational Psychiatry*, 10(1).
